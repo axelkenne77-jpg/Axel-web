@@ -1,0 +1,37 @@
+.bold {
+      font-weight: bold;
+      background-color: rgba(242,164,113,.5);
+   }
+   hr {
+       font-style: normal;color: black;
+   }
+blockquote {
+             font-style: italic;color: brown;
+             background-color: rgba(242,164,113,.5);
+           }  
+header {
+      background-image:url(02f28916a66990ecc712c824567e8726.jpg);
+      font-size: larger;
+      background-size: 50cm 800px;
+      background-repeat: no-repeat; 
+}
+section , tfoot  {
+          font-size: x-large;
+}  
+form {
+      background-color: rgba(71, 121, 212,.4); 
+}    
+body {
+        background-color: rgba(112, 167, 164,.4);
+        background-image:url(8bdf08d285cc748374f86c3abd3b88e3.jpg);
+        background-size: cover;
+        font-size: 4vh;
+        text-align: center;
+        font-style: normal;color: aliceblue;
+}
+p {
+    text-indent: 30px;  
+}
+ul {
+     text-align: left;
+}
